@@ -1,0 +1,7 @@
+*.exe
+dist/
+*.log
+cookies*.txt
+*cookies.txt
+state*.json
+WebView/
